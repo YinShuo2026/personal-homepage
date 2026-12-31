@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yin Shuo · 个人主页</title>
+<meta name="description" content="Yin Shuo 的个人主页。关于税务、企业融资和在上海的校园生活。">
+<style>
+*{box-sizing:border-box}
+:root{--paper:#faf8f1;--ink:#123f40;--muted:#486661;--accent:#ac432b;--line:#c8d1c6}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 Arial,"PingFang SC","Microsoft YaHei",sans-serif}
+header,main,footer{width:min(88%,1160px);margin:auto}
+header,nav,footer,.button,.mark,figcaption,.mini{display:flex;align-items:center;justify-content:space-between}
+header{padding:23px 0;border-bottom:1px solid var(--line)}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}
+a:hover,button:hover{color:var(--accent)}
+:focus-visible{outline:3px solid #cd603e;outline-offset:5px}
+.mark{gap:12px;font:bold 21px Georgia,serif}
+.stamp{display:grid;place-items:center;background:var(--ink);color:var(--paper);width:40px;height:40px;border-radius:50%;font:italic 20px Georgia;letter-spacing:-2px;padding-right:3px}
+nav{font-size:14px;gap:clamp(22px,3vw,48px)}
+#lang{border:1px solid var(--line);border-radius:30px;padding:3px 14px;font-size:13px}
+.hero{display:grid;grid-template-columns:1fr 1.09fr;align-items:center;gap:7%;padding:clamp(42px,5.5vw,82px) 0}
+.mini,figcaption,.label,footer{font:12px/1.65 "Courier New",monospace;letter-spacing:.09em}
+.mini{justify-content:start;gap:10px;letter-spacing:.13em}
+.mini::before{content:"";width:8px;height:8px;border-radius:50%;background:#ce5838}
+h1{font:normal clamp(76px,8.7vw,118px)/1 Georgia,"Times New Roman",serif;letter-spacing:-.068em;margin:22px 0}
+h1 i{color:var(--accent)}
+.intro{font-size:clamp(20px,1.8vw,26px);font-weight:600;line-height:1.5;margin:24px 0 12px}
+p{margin:0}
+.bio,.story p{color:var(--muted);line-height:2;max-width:29em}
+.actions{display:flex;align-items:center;gap:28px;margin-top:32px;font-size:15px}
+.button{background:var(--ink);color:white;border-radius:4px;gap:24px;padding:11px 21px}
+.button:hover{background:#235856;color:white}
+.github{border-bottom:1px solid}
+figure{margin:0}
+svg{display:block;width:100%;height:auto;border-radius:4px}
+figcaption{margin-top:11px;color:var(--muted);font-size:11px}
+#topics{border-block:1px solid var(--line);display:grid;grid-template-columns:1fr 1.09fr;gap:7%;padding:55px 0 66px}
+.label{color:var(--accent);letter-spacing:.15em}
+h2{font:normal 38px/1.35 Georgia,"Songti SC",SimSun,serif;letter-spacing:-.04em;margin:10px 0 25px}
+.choices{display:grid}
+.choices button{display:flex;align-items:center;gap:17px;border-top:1px solid var(--line);padding:13px 0;text-align:left}
+.choices button b{font:13px monospace;font-weight:400}
+[aria-pressed=true]{color:var(--accent);font-weight:bold}
+[aria-pressed=true]::after{content:"→";font-size:20px;margin-left:auto}
+.story{background:#e7ede4;padding:clamp(24px,3.7vw,54px);display:flex;flex-direction:column;justify-content:center;border-radius:4px}
+h3{font-size:23px;line-height:1.55;margin:14px 0}
+footer{padding:28px 0 38px;color:var(--muted)}
+@media(max-width:810px){
+header{padding:16px 0}.mark{font-size:18px;gap:8px}.stamp{width:34px;height:34px;font-size:17px}nav{gap:16px}nav a:first-child{display:none}
+.hero,#topics{grid-template-columns:1fr;gap:32px;padding:36px 0}
+h1{font-size:clamp(62px,16vw,100px);margin:18px 0}.intro{margin-top:18px}
+.bio,.story p{max-width:none}.actions{margin-top:23px}.mini{font-size:11px}h2{font-size:30px;margin-bottom:15px}
+figcaption,footer{font-size:10px}.story{min-height:230px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<header>
+  <a class="mark" href="#top"><span class="stamp" aria-hidden="true">YS</span>Yin Shuo</a>
+  <nav><a href="#me" data-en="About">关于我</a><a href="#topics" data-en="Interests">兴趣手记</a><button id="lang" aria-label="Switch to English">EN</button></nav>
+</header>
+<main>
+ <section class="hero" id="me">
+  <div>
+   <div class="mini">SHANGHAI &nbsp;/&nbsp; <time id="clock">UTC+8</time></div>
+   <h1>Yin Shuo<i>.</i></h1>
+   <p class="intro" data-en="Hello, I’m a taxation student in Shanghai.">你好，我在复旦读税务硕士。</p>
+   <p class="bio" data-en="I studied international trade before joining Fudan University’s School of Economics. Now I’m curious about how tax rules shape the way companies raise money and grow.">本科时我学的是国际经济与贸易。来到复旦大学经济学院后，我开始从税收的角度看企业，尤其好奇一条税收规则会怎样影响企业融资和扩张。</p>
+   <div class="actions"><a href="#topics" class="button"><span data-en="My interests">看看我的兴趣</span><span aria-hidden="true">↓</span></a><a class="github" href="https://github.com/YinShuo2026" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+  </div>
+  <figure>
+   <svg role="img" aria-label="上海黄浦江落日与陆家嘴天际线 · Shanghai at sunset" viewBox="0 0 600 490" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+     <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#85bbb9"/><stop offset=".56" stop-color="#f6d6a3"/><stop offset="1" stop-color="#ef9067"/></linearGradient>
+     <linearGradient id="river" x2="0" y2="1"><stop stop-color="#93b6a6"/><stop offset="1" stop-color="#266465"/></linearGradient>
+     <pattern id="glass" width="6" height="7" patternUnits="userSpaceOnUse"><path d="M0 1h6" stroke="#91b5a7" stroke-width="1.8"/></pattern>
+     <pattern id="glint" width="49" height="17" patternUnits="userSpaceOnUse"><path d="M4 2h38M11 8h16m5 1h10M0 14h16m5 0h26" stroke="#ffe5ac" stroke-width="2"/></pattern>
+     <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" stitchTiles="stitch"/></filter>
+    </defs>
+    <path fill="url(#sky)" d="M0 0h600v356H0z"/>
+    <circle cx="205" cy="211" r="96" fill="#fff0be"/>
+    <path fill="#fff3d4" opacity=".68" d="M0 94q44-6 60 0 27-18 55 1l61 4H0zm290 68 70-5q17-10 30-3 22-12 49 3l61 5zM2 212l110-7 75 7zM438 60l94-5 68-8v13z"/>
+    <g fill="none" stroke="#204b4b" stroke-width="2.2" stroke-linecap="round"><path d="M83 141q9-3 15 4 3-9 13-10M113 154q5-1 10 3 3-6 9-7M127 117q8-2 14 4 4-8 12-9"/></g>
+    <path fill="#b88769" d="M0 296h31v-27h29v33h24v-44h14v-17h6v17h14v64h43v-29h30v20h23v-46h15v13h16v26h18v-62h22v11h15v61h20v-37h42v30h58v-16h44v-23h46v-33h29v60h28v-35h33v101H0z"/>
+    <path fill="#587c73" d="M0 246h18v79h17v-41h41v47h25v-19h85v-9h24v25h32v-50h29v44h26v-19h47v-49h82v64h53v-64h31v43h21v-22h18v-50h34v71h17v62H0z"/>
+    <g fill="#205454">
+     <path d="M142 241l-28 107h9l25-79 22 79h11l-30-107zM138 155h16v192h-16zM142 88h7v70h-7z"/>
+     <path d="M145 42v109M135 245h24" stroke="#205454" stroke-width="2"/>
+     <path d="M145 164v147" stroke="#efb47f" stroke-width="3"/>
+     <circle cx="145" cy="149" r="13"/><circle cx="145" cy="234" r="29"/>
+     <path d="M118 228h54M119 241h52M134 146h22" stroke="#f6b17a" stroke-width="3"/>
+     <path d="M302 341v-81h9v-41h5v-27h6v-23h5v-17h5v-20h3v20h5v17h5v23h6v27h5v41h9v81z"/>
+     <path d="M309 332v-73h7v-39h5v-29h6v-18h5v159z" fill="url(#glass)"/>
+     <path fill-rule="evenodd" d="M365 342l6-227h43l14 227zM378 123l4 25h24l2-25z"/>
+     <path fill="#78a092" d="M373 152l40 173H370z"/>
+     <path d="M426 338q23-113 21-247l27-20q35 114 18 267z"/>
+     <path fill="#618e83" d="M447 91l27-20q-1 148-43 246 16-131 16-226"/>
+     <path fill="url(#glass)" d="M426 338q23-113 21-247l27-20q35 114 18 267z"/>
+    </g>
+    <path fill="#143e41" d="M0 310h49v27h18v-28h25v30h17v-16h19v14h50v-35h28v39h20v-17h32v-15h22v26h28v-48h16v55h25v-21h21v19h35v-58h25v35h54v-39h33v55h15v-17h21v-29h36v43h11v27H0z"/>
+    <path fill="url(#river)" d="M0 356h600v134H0z"/>
+    <path fill="url(#glint)" d="M113 356h169l-70 27 37 8-45 12 72 15-56 7 89 19-60 8 62 25H83l80-15-33-8 43-20-29-7 34-14-57-14 52-20z"/>
+    <path stroke="#1e5254" stroke-width="3" d="M0 365h81m6 0h19m144 0h172m8 0h54m15 0h101M28 386h89m168-2h63m5 0h35m102 0h110M0 410h95m213 5h68m23 0h166M24 449h107m189-6h87m9 0h128M0 469h43m423-4h134"/>
+    <path stroke="#ffe3a7" stroke-width="2" d="M13 374h48m255 2h72m23 23h114M22 425h83m192 42h55m157-12h81"/>
+    <g fill="#133e41"><path d="M351 422h116l-14 13h-89zm19 0v-12h63l10 12zm18-12v-9h26v9z"/><path d="M377 414h52" stroke="#ffda96" stroke-width="4" stroke-dasharray="7 3"/><path d="M400 402v-17" stroke="#133e41" stroke-width="2"/><path d="M401 386l13 4-13 3z" fill="#d9603d"/></g>
+    <path stroke="#f9ce92" stroke-width="2" d="M295 435h64m-86 5h101m12 0h32"/>
+    <path filter="url(#paper)" opacity=".12" d="M0 0h600v490H0z"/>
+   </svg>
+   <figcaption><span data-en="Huangpu River at dusk">黄浦江畔 · 日落时分</span><span>31° N &nbsp; 121° E</span></figcaption>
+  </figure>
+ </section>
+ <section id="topics">
+  <div><div class="label">FIELD NOTES</div><h2 data-en="A few interests">兴趣手记</h2>
+   <div class="choices">
+    <button aria-pressed="true"><b>01</b><span data-en="Tax &amp; everyday choices">税收与日常选择</span></button>
+    <button aria-pressed="false"><b>02</b><span data-en="Corporate finance">企业融资</span></button>
+    <button aria-pressed="false"><b>03</b><span data-en="Campus life">在校园里</span></button>
+   </div>
+  </div>
+  <div class="story" aria-live="polite">
+   <article><div class="label">01 &nbsp; / &nbsp; TAXATION</div><h3 data-en="Who benefits from a tax deduction?">同样存一笔养老金，谁省的税更多？</h3><p data-en="I like to start with two people who put the same amount into a personal pension account. Changing just their taxable income makes it easier to see how the value of a deduction varies.">学到个人养老金时，我喜欢把两个人的账放在一起算。假设他们每年存入相同的金额，只改变应纳税所得额，再看看两人当年各能省下多少税。</p></article>
+   <article hidden><div class="label">02 &nbsp; / &nbsp; FINANCE</div><h3 data-en="Where will the money go?">一家公司上市后，钱打算花在哪儿？</h3><p data-en="When reading an IPO prospectus, I often jump to the use of proceeds. If the company plans to expand production, I look back at its orders and how much of its current capacity it uses.">读招股书时，我常常先翻到“募集资金运用”。如果一家公司计划建新厂，我就会往前翻，看看它现有的产线有多忙，手里又有多少订单。</p></article>
+   <article hidden><div class="label">03 &nbsp; / &nbsp; CAMPUS</div><h3 data-en="After class, a change of pace">下课以后，去看场演出</h3><p data-en="I make time for workouts, campus shows and dances. One of my favorite things about a live performance is staying afterwards to compare notes with friends about the moments we remember.">课余时间，我喜欢健身，也爱去看校园演出、参加舞会。散场后和朋友边走边聊，才会发现同一场演出，大家记住的可能是完全不同的片段。</p></article>
+  </div>
+ </section>
+</main>
+<footer><span>© Yin Shuo</span><a href="#top" data-en="Back to top ↑">回到顶部 ↑</a></footer>
+<script>
+const clock=document.getElementById('clock');
+const format=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Shanghai',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+function tick(){clock.textContent=format.format(new Date())+' CST'}
+tick();setInterval(tick,10000);
+const buttons=document.querySelectorAll('.choices button');
+const entries=document.querySelectorAll('article');
+buttons.forEach((button,i)=>button.addEventListener('click',()=>{
+  buttons.forEach((item,j)=>{item.setAttribute('aria-pressed',String(i===j));entries[j].hidden=i!==j});
+}));
+const lang=document.getElementById('lang');
+const words=document.querySelectorAll('[data-en]');
+words.forEach(item=>item.dataset.zh=item.textContent);
+lang.addEventListener('click',()=>{
+  const en=document.documentElement.lang!=='en';
+  document.documentElement.lang=en?'en':'zh-CN';
+  words.forEach(item=>item.textContent=en?item.dataset.en:item.dataset.zh);
+  lang.textContent=en?'中文':'EN';
+  lang.setAttribute('aria-label',en?'切换为中文':'Switch to English');
+  document.title=en?'Yin Shuo · Personal Homepage':'Yin Shuo · 个人主页';
+});
+</script>
+</body>
+</html>
